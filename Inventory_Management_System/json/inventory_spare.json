@@ -1,0 +1,161 @@
+[
+    {
+        "id": 12,
+        "name": "Black chainbody",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A series of connected metal\nRequires 10 Defence to equip it.",
+        "equipSlot": "Body",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -15,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 22,
+            "slash": 32,
+            "crush": 39,
+            "magic": -3,
+            "range": 24
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 20
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "name": "White full helmet",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A full face helmet\nRequires 10 Defence to equip it.",
+        "equipSlot": "Head",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -6,
+            "range": -3
+        },
+        "defenceBonus": {
+            "stab": 12,
+            "slash": 13,
+            "crush": 10,
+            "magic": -1,
+            "range": 12
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 10
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "name": "Frog-leather boots",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "Boots made out of frog hide\nRequires 25 Defence and 25 Ranged to equip.",
+        "equipSlot": "Feet",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -8,
+            "range": 2
+        },
+        "defenceBonus": {
+            "stab": 1,
+            "slash": 1,
+            "crush": 1,
+            "magic": 0,
+            "range": 1
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 25
+            },
+            {
+                "skillName": "Ranged",
+                "requiredLevel": 25
+            }
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Shrimps",
+        "type": "Food",
+        "quantity": 1,
+        "description": "Some nicely cooked shrimp.",
+        "usesLeft": 1,
+        "hitPoints": 3
+
+    },
+    {
+        "id": 32,
+        "name": "Strength potion",
+        "type": "Potion",
+        "quantity": 1,
+        "description": "4 doses of Strength potion.",
+        "usesLeft": 4,
+        "boost": {
+            "skill": "Strength",
+            "multiplier": 0.1,
+            "summand": 3
+        }
+    },
+    {
+        "id": 1,
+        "name": "Mithril Battleaxe",
+        "type": "Weapon",
+        "quantity": 1,
+        "description": "Made with 3 mithril bars\nRequires 20 Attack to wield it.",
+        "equipSlot": "Weapon",
+        "attackBonus": {
+            "stab": -2,
+            "slash": 22,
+            "crush": 17,
+            "magic": 0,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": -1
+        },
+        "combatBonus": {
+            "meleeStrength": 29,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Attack",
+                "requiredLevel": 20
+            }
+        ]
+    }
+]

@@ -1,0 +1,395 @@
+[
+    {
+        "id": 10,
+        "name": "Coif",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "Light weight head protection\nRequires 20 Ranged to equip it.",
+        "equipSlot": "Head",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -1,
+            "range": 2
+        },
+        "defenceBonus": {
+            "stab": 4,
+            "slash": 6,
+            "crush": 8,
+            "magic": 4,
+            "range": 4
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Ranged",
+                "requiredLevel": 20
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "name": "Adamant gloves",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A pair of nice gloves\nRequires 13 Defence to equip it.",
+        "equipSlot": "Gloves",
+        "attackBonus": {
+            "stab": 3,
+            "slash": 3,
+            "crush": 3,
+            "magic": 2,
+            "range": 3
+        },
+        "defenceBonus": {
+            "stab": 3,
+            "slash": 3,
+            "crush": 3,
+            "magic": 2,
+            "range": 3
+        },
+        "combatBonus": {
+            "meleeStrength": 3,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 13
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "name": "Bronze platelegs",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "These look pretty heavy\nNo skills required.",
+        "equipSlot": "Legs",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -21,
+            "range": -11
+        },
+        "defenceBonus": {
+            "stab": 8,
+            "slash": 7,
+            "crush": 6,
+            "magic": -4,
+            "range": 7
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 9,
+        "name": "White full helmet",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A full face helmet\nRequires 10 Defence to equip it.",
+        "equipSlot": "Head",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -6,
+            "range": -3
+        },
+        "defenceBonus": {
+            "stab": 12,
+            "slash": 13,
+            "crush": 10,
+            "magic": -1,
+            "range": 12
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 10
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "name": "Iron gloves",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A pair of metal gloves\nNo skills required.",
+        "equipSlot": "Gloves",
+        "attackBonus": {
+            "stab": 3,
+            "slash": 3,
+            "crush": 3,
+            "magic": 2,
+            "range": 3
+        },
+        "defenceBonus": {
+            "stab": 3,
+            "slash": 3,
+            "crush": 3,
+            "magic": 2,
+            "range": 3
+        },
+        "combatBonus": {
+            "meleeStrength": 3,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 12,
+        "name": "Black chainbody",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "A series of connected metal\nRequires 10 Defence to equip it.",
+        "equipSlot": "Body",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -15,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 22,
+            "slash": 32,
+            "crush": 39,
+            "magic": -3,
+            "range": 24
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 18,
+        "name": "Frog-leather boots",
+        "type": "Armor",
+        "quantity": 1,
+        "description": "Boots made out of frog hide\nRequires 25 Defence and 25 Ranged to equip.",
+        "equipSlot": "Feet",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -8,
+            "range": 2
+        },
+        "defenceBonus": {
+            "stab": 1,
+            "slash": 1,
+            "crush": 1,
+            "magic": 0,
+            "range": 1
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Defence",
+                "requiredLevel": 25
+            },
+            {
+                "skillName": "Ranged",
+                "requiredLevel": 25
+            }
+        ]
+    },
+    {
+        "id": 27,
+        "name": "Bronze arrow",
+        "type": "Ammunition",
+        "quantity": 1,
+        "description": "Arrows with bronze heads\nNo skills required.",
+        "equipSlot": "Arrow",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 0
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 7,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 4,
+        "name": "Willow comp bow",
+        "type": "Weapon",
+        "quantity": 1,
+        "description": "Reward from Easy Treasure Trails\nCan use arrows up to mithril\nRequires 20 Ranged to wield it.",
+        "equipSlot": "Weapon",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 22
+        },
+        "defenceBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 0
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Ranged",
+                "requiredLevel": 20
+            }
+        ]
+    },
+    {
+        "id": 20,
+        "name": "Fire cape",
+        "type": "Accessory",
+        "quantity": 1,
+        "description": "A cape of fire\nNo skills required.",
+        "equipSlot": "Cape",
+        "attackBonus": {
+            "stab": 1,
+            "slash": 1,
+            "crush": 1,
+            "magic": 1,
+            "range": 1
+        },
+        "defenceBonus": {
+            "stab": 11,
+            "slash": 11,
+            "crush": 11,
+            "magic": 11,
+            "range": 11
+        },
+        "combatBonus": {
+            "meleeStrength": 4,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 29,
+        "name": "Shrimps",
+        "type": "Food",
+        "quantity": 1,
+        "description": "Some nicely cooked shrimp.",
+        "usesLeft": 1,
+        "hitPoints": 3
+
+    },
+    {
+        "id": 32,
+        "name": "Strength potion",
+        "type": "Potion",
+        "quantity": 1,
+        "description": "4 doses of Strength potion.",
+        "usesLeft": 4,
+        "boost": {
+            "skill": "Strength",
+            "multiplier": 0.1,
+            "summand": 3
+        }
+    },
+    {
+        "id": 26,
+        "name": "Neitiznot shield",
+        "type": "Weapon",
+        "quantity": 1,
+        "description": "A wooden shield with a rope rim\nRequires 25 Defence to wield it.",
+        "equipSlot": "Shield",
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": -10,
+            "range": -10
+        },
+        "defenceBonus": {
+            "stab": 17,
+            "slash": 17,
+            "crush": 31,
+            "magic": -4,
+            "range": 33
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": []
+    },
+    {
+        "id": 1,
+        "name": "Mithril Battleaxe",
+        "type": "Weapon",
+        "quantity": 1,
+        "description": "Made with 3 mithril bars\nRequires 20 Attack to wield it.",
+        "equipSlot": "Weapon",
+        "attackBonus": {
+            "stab": -2,
+            "slash": 22,
+            "crush": 17,
+            "magic": 0,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": -1
+        },
+        "combatBonus": {
+            "meleeStrength": 29,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        },
+        "skillRequirements": [
+            {
+                "skillName": "Attack",
+                "requiredLevel": 20
+            }
+        ]
+    }
+]

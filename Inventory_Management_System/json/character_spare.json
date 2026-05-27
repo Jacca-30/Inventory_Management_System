@@ -1,0 +1,116 @@
+    {
+        "name": "Jacca_40",
+        "skills": [
+            {
+                "skillName": "Attack",
+                "level": 1
+            },
+            {
+                "skillName": "Defence",
+                "level": 1
+            },
+            {
+                "skillName": "Strength",
+                "level": 1
+            },
+            {
+                "skillName": "Hitpoints",
+                "level": 1
+            },
+            {
+                "skillName": "Ranged",
+                "level": 1
+            },
+            {
+                "skillName": "Magic",
+                "level": 1
+            }
+        ],
+        "equipment": [
+            {
+                "slotName": "Head",
+                "minIdRange": 9,
+                "maxIdRange": 11,
+                "occupied": false
+            },
+            {
+                "slotName": "Cape",
+                "minIdRange": 19,
+                "maxIdRange": 20,
+                "occupied": false
+            },
+            {
+                "slotName": "Neck",
+                "minIdRange": 23,
+                "maxIdRange": 24,
+                "occupied": false
+            },
+            {
+                "slotName": "Weapon",
+                "minIdRange": 1,
+                "maxIdRange": 6,
+                "occupied": false
+            },
+            {
+                "slotName": "Body",
+                "minIdRange": 12,
+                "maxIdRange": 14,
+                "occupied": false
+            },
+            {
+                "slotName": "Shield",
+                "minIdRange": 25,
+                "maxIdRange": 26,
+                "occupied": false
+            },
+            {
+                "slotName": "Legs",
+                "minIdRange": 15,
+                "maxIdRange": 16,
+                "occupied": false
+            },
+            {
+                "slotName": "Gloves",
+                "minIdRange": 7,
+                "maxIdRange": 8,
+                "occupied": false
+            },
+            {
+                "slotName": "Feet",
+                "minIdRange": 17,
+                "maxIdRange": 18,
+                "occupied": false
+            },
+            {
+                "slotName": "Ring",
+                "minIdRange": 21,
+                "maxIdRange": 22,
+                "occupied": false
+            },
+            {
+                "slotName": "Arrow",
+                "minIdRange": 27,
+                "maxIdRange": 28,
+                "occupied": false
+            }
+        ],
+        "attackBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 0
+        },
+        "defenceBonus": {
+            "stab": 0,
+            "slash": 0,
+            "crush": 0,
+            "magic": 0,
+            "range": 0
+        },
+        "combatBonus": {
+            "meleeStrength": 0,
+            "rangedStrength": 0,
+            "magicDamage": 0
+        }
+    }
